@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": "admin-001",
+      "email": "admin@edunotes.com",
+      "full_name": "Admin User",
+      "password_hash": "$2a$10$5JoiC0CfeGpaRW/FrnDeVubmr6SSvHXH1CXOsBP7A2QS8FWoWcQfa",
+      "role": "admin",
+      "purchased_content_ids": [],
+      "created_at": "2026-01-03T15:46:11.878Z",
+      "updated_at": "2026-01-03T15:46:11.880Z"
+    },
+    {
+      "id": "4f38b3a8-9b8c-433b-84f8-74759c62f3aa",
+      "email": "aaaaa@gmail.com",
+      "phone": "+917083452095",
+      "full_name": "Arif Hussain Tumbagi",
+      "password_hash": "$2a$10$ECggiXnXCty6pWsu./E0Fu2oJ0IIbpMRcJlSYIqBwJ/DX3ZxRBu8W",
+      "role": "student",
+      "purchased_content_ids": [],
+      "created_at": "2026-01-03T16:06:40.740Z",
+      "updated_at": "2026-01-03T16:06:40.740Z"
+    }
+  ],
+  "content": [],
+  "transactions": []
+}
